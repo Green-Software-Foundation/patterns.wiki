@@ -1,2 +1,33 @@
-* https://github.com/Green-Software-Foundation/patterns/issues/258
-* https://github.com/Green-Software-Foundation/patterns/discussions/280
+# What
+
+We are going to run a series of virtual Design Thinking workshops to restart and reshape the Green Software Patterns project. 
+
+We are aiming to:
+
+* Redesign the Green Software Pattern experience
+* Consider how we position the GSF as the authority on green software pattern
+* Develop a new strategy to help the catalogue continue growing and evolving beyond the current state
+* Focus on the catalogue rather than the individual patterns
+
+https://github.com/Green-Software-Foundation/patterns/discussions/280
+
+# When
+
+The workshops will run on:
+
+* Wednesday 24 January 2024
+* Wednesday 31 January 2024
+* Wednesday 7 February 2024
+* Wednesday 14 February 2024
+
+Each workshop will start at 16:00 GMT and run for 2 hours.
+
+The workshops are spread over multiple weeks to allow those not able to attend to get involved between sessions.
+
+We will present the outcomes of the workshops in the project call on Tuesday 27th February 2024.
+
+# How
+
+* We will run virtual workshops over Zoom
+* We will collaborate using Miro. The board will be publicly accessible for those not able to attend
+* A participant pack will be provided for those attending to ensure we are able to get the most from our time together
