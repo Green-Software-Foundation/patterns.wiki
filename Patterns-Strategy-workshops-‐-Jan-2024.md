@@ -56,3 +56,7 @@ imdacharlene | IMDA | Assistant Director , BizTech Group
 * We will run virtual workshops over Zoom
 * We will collaborate using Miro. The board will be publicly accessible for those not able to attend
 * A participant pack will be provided for those attending to ensure we are able to get the most from our time together
+
+# Participant Pre-Read
+
+TBC
