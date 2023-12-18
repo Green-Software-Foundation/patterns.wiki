@@ -50,6 +50,9 @@ peaMS | Microsoft | Principal Engineering Manager, FastTrack for Azure
 pgregrivera | CAST | VP CAST Highlight
 ikolaxis | Accenture | Director - Technology Research
 imdacharlene | IMDA | Assistant Director , BizTech Group
+simonthurman | Microsoft | Cloud Solution Architect
+tholewis | Microsoft | Principal Developer Advocate
+
 
 # How
 
