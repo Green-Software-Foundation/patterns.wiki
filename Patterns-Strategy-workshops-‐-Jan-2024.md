@@ -26,6 +26,31 @@ The workshops are spread over multiple weeks to allow those not able to attend t
 
 We will present the outcomes of the workshops in the project call on Tuesday 27th February 2024.
 
+# Who
+
+* Facilitator - [Peter Wadsworth](https://www.linkedin.com/in/petewadsworth/)
+
+Participant | Member Organisation | Role | WS1 | WS2 | WS3 | WS4 |
+-- | -- | -- | -- | -- | -- | -- |
+franziska-warncke | NTT Data | Cloud Engineer
+Cavvar | NTT Data | Senior Technical Consultant
+greenhsu123 | Goldman Sachs | SRE
+kapokasa | AVEVA | R&D Partner Technologist
+pdematos12 | AVEVA | User Research Lead
+sk16-dev | Microsoft | Business Program Manager, Product Operations
+cdhaens | Siemens | Head of Research Group
+philippqf | Siemens | User Experience Designer
+filga | Shell | Sustainable Software Lead
+sheptris | Shell | Principle Software Engineer \| Engineering Lead, Carbon Trading at Shell
+muemich | re:cinq | Chief Technology Officer
+navveenb | Accenture | Managing Director & Chief Technologist - Technology Sustainability Innovation
+tellingmachine | Aveva | Principal Technologist
+sfontanarrosa | Globant | VP of Technology
+peaMS | Microsoft | Principal Engineering Manager, FastTrack for Azure
+pgregrivera | CAST | VP CAST Highlight
+ikolaxis | Accenture | Director - Technology Research
+imdacharlene | IMDA | Assistant Director , BizTech Group
+
 # How
 
 * We will run virtual workshops over Zoom
