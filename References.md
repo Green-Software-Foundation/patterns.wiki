@@ -1,9 +1,5 @@
 # Pattern Catalogues
 
-
-* https://github.com/Green-Software-Foundation/patterns/issues/244
-
-
 ## Architecture patterns
 
 * [Cloud design patterns - Azure Architecture Center | Microsoft Learn](https://learn.microsoft.com/en-us/azure/architecture/patterns/#catalog-of-patterns)
