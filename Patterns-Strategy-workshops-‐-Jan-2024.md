@@ -2,19 +2,19 @@
 
 We are going to run a series of virtual Design Thinking workshops to restart and reshape the Green Software Patterns project. 
 
-We want to:
+### We want to:
 
 * Redesign the Green Software Pattern experience
 * Consider how we position the GSF as the authority on green software pattern
 * Develop a new strategy to help the catalogue continue growing and evolving beyond the current state
 
-We will:
+### We will:
 
 * Focus on the catalogue holistically
 * Consider Information Architecture
 * Constantly consider the needs of our users
 
-We won't:
+### We won't:
 
 * Focus on the existing patterns - We are going to assume the current patterns and pattern structure is fit for purpose
 * Write new patterns
@@ -39,7 +39,7 @@ We will present the outcomes of the workshops in the project call on Tuesday 27t
 
 # Who
 
-* Facilitator - [Peter Wadsworth](https://www.linkedin.com/in/petewadsworth/)
+Facilitator - [Peter Wadsworth](https://www.linkedin.com/in/petewadsworth/)
 
 Participant | Member Organisation | Role | WS1 | WS2 | WS3 | WS4 |
 -- | -- | -- | -- | -- | -- | -- |
