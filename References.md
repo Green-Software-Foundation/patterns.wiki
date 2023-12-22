@@ -42,3 +42,4 @@
 
 * [Patterns of sustainability - Going green in IT - Speaker Deck](https://speakerdeck.com/ufried/patterns-of-sustainability-going-green-in-it)
 * [Cloud Native Patterns Library](https://www.cnpatterns.org/patterns-library)
+* [The Drawdown Labs Job Function Action Guides are practical and shareable resources that highlight specific, high-impact climate actions employees in common corporate professions can take at work](https://drawdown.org/programs/drawdown-labs/job-function-action-guides)
