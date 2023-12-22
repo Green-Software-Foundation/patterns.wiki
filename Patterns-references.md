@@ -10,7 +10,24 @@
 * [Sustainability Guidelines Archive](https://sustainablewebdesign.org/guidelines/) 
 * [Software-Pattern.org](http://software-pattern.org/)
 * [Patterns Library](https://www.cnpatterns.org/patterns-library)
-* [Gang of Four Design Patterns - Spring Framework Guru](https://springframework.guru/gang-of-four-design-patterns/)
+
 * https://github.com/Green-Software-Foundation/patterns/issues/254
 * https://github.com/Green-Software-Foundation/patterns/issues/244
+
+
+
+## Coding patterns
+
+* [Gang of Four Design Patterns - Spring Framework Guru](https://springframework.guru/gang-of-four-design-patterns/)
 * https://doc.casthighlight.com/greenpatterns/
+
+
+## Design patterns
+
+* https://boagworld.com/design/pattern-library/
+* [Design patterns](https://ui-patterns.com/patterns)
+* [Design Patterns - BBC GEL](https://www.bbc.co.uk/gel/guidelines/category/design-patterns) 
+* [Starbucks React Pattern Library](https://www.starbucks.com/developer/pattern-library)
+* [Mailchimp Pattern Library](https://ux.mailchimp.com/patterns/color)
+* [Responsible Design Card Library v1.0](https://docs.google.com/presentation/d/1PjKtTrIQjppasdPP5jz2O6X-eFO-CrQFqCwruMnXhdg/edit#slide=id.g25df662030f_1_130) 
+* [Pip Decks for Educators](https://pipdecks.com/pages/pip-decks-for-educators)
