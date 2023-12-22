@@ -17,13 +17,10 @@
 
 ## Design patterns
 
-* https://boagworld.com/design/pattern-library/
 * [Design patterns](https://ui-patterns.com/patterns)
-* [Design Patterns - BBC GEL](https://www.bbc.co.uk/gel/guidelines/category/design-patterns) 
-* [Starbucks React Pattern Library](https://www.starbucks.com/developer/pattern-library)
-* [Mailchimp Pattern Library](https://ux.mailchimp.com/patterns/color)
-* [Responsible Design Card Library v1.0](https://docs.google.com/presentation/d/1PjKtTrIQjppasdPP5jz2O6X-eFO-CrQFqCwruMnXhdg/edit#slide=id.g25df662030f_1_130) 
-* [Pip Decks for Educators](https://pipdecks.com/pages/pip-decks-for-educators)
+* [Design Patterns - BBC GEL](https://www.bbc.co.uk/gel/guidelines/category/design-patterns)
+* [Responsible Design Card Library v1.0](https://docs.google.com/presentation/d/1PjKtTrIQjppasdPP5jz2O6X-eFO-CrQFqCwruMnXhdg/edit#slide=id.g25df662030f_1_130)
+* https://greentheweb.com/best-practices/
 
 ## Product patterns
 
@@ -43,3 +40,5 @@
 * [Patterns of sustainability - Going green in IT - Speaker Deck](https://speakerdeck.com/ufried/patterns-of-sustainability-going-green-in-it)
 * [Cloud Native Patterns Library](https://www.cnpatterns.org/patterns-library)
 * [The Drawdown Labs Job Function Action Guides are practical and shareable resources that highlight specific, high-impact climate actions employees in common corporate professions can take at work](https://drawdown.org/programs/drawdown-labs/job-function-action-guides)
+* [Pip Decks for Educators](https://pipdecks.com/pages/pip-decks-for-educators)
+* https://boagworld.com/design/pattern-library/
