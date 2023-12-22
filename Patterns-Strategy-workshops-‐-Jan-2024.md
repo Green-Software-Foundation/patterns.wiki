@@ -11,6 +11,7 @@ We want to:
 We will:
 
 * Focus on the catalogue holistically
+* Consider Information Architecture
 * Constantly consider the needs of our users
 
 We won't:
