@@ -4,6 +4,7 @@
 
 * [Cloud design patterns - Azure Architecture Center | Microsoft Learn](https://learn.microsoft.com/en-us/azure/architecture/patterns/#catalog-of-patterns)
 * [Green Software Architecture Patterns](https://github.com/Green-Software-Foundation/patterns/issues/254)
+* [Green DevOps: Sustainable way of doing DevOps](https://medium.com/@tajinder.singh1985/green-devops-sustainable-way-of-doing-devops-e69429b01933)
 
 
 ## Coding patterns
@@ -33,8 +34,11 @@
 * [Web Sustainability Guidelines (WSG) 1.0](https://w3c.github.io/sustyweb/)
 * [Sustainability Guidelines Archive](https://sustainablewebdesign.org/guidelines/) 
 * https://github.com/mikeyhogarth/the-green-web-dev-book/blob/main/src/SUMMARY.md
+* https://github.com/cnumr/best-practices
+* https://gr491.isit-europe.org/en/
+* https://almanac.httparchive.org/en/2022/sustainability
 
-## a 
+## Misc
 
 * [Patterns of sustainability - Going green in IT - Speaker Deck](https://speakerdeck.com/ufried/patterns-of-sustainability-going-green-in-it)
-* [Patterns Library](https://www.cnpatterns.org/patterns-library)
+* [Cloud Native Patterns Library](https://www.cnpatterns.org/patterns-library)
