@@ -2,12 +2,23 @@
 
 We are going to run a series of virtual Design Thinking workshops to restart and reshape the Green Software Patterns project. 
 
-We are aiming to:
+We want to:
 
 * Redesign the Green Software Pattern experience
 * Consider how we position the GSF as the authority on green software pattern
 * Develop a new strategy to help the catalogue continue growing and evolving beyond the current state
 * Focus on the catalogue rather than the individual patterns
+
+We will:
+
+* Holistically look at the current catalogue
+
+We won't:
+
+* Focus on the existing patterns - We are going to assume the current patterns and pattern structure is fit for purpose
+* Write new patterns
+
+
 
 https://github.com/Green-Software-Foundation/patterns/discussions/280
 
