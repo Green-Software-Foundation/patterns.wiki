@@ -1,12 +1,13 @@
 # Pattern Catalogues
 
-* https://github.com/Green-Software-Foundation/patterns/issues/254
+
 * https://github.com/Green-Software-Foundation/patterns/issues/244
 
 
 ## Architecture patterns
 
 * [Cloud design patterns - Azure Architecture Center | Microsoft Learn](https://learn.microsoft.com/en-us/azure/architecture/patterns/#catalog-of-patterns)
+* [Green Software Architecture Patterns](https://github.com/Green-Software-Foundation/patterns/issues/254)
 
 
 ## Coding patterns
@@ -35,6 +36,7 @@
 
 * [Web Sustainability Guidelines (WSG) 1.0](https://w3c.github.io/sustyweb/)
 * [Sustainability Guidelines Archive](https://sustainablewebdesign.org/guidelines/) 
+* https://github.com/mikeyhogarth/the-green-web-dev-book/blob/main/src/SUMMARY.md
 
 ## a 
 
