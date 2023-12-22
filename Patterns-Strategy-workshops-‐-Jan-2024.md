@@ -7,18 +7,17 @@ We want to:
 * Redesign the Green Software Pattern experience
 * Consider how we position the GSF as the authority on green software pattern
 * Develop a new strategy to help the catalogue continue growing and evolving beyond the current state
-* Focus on the catalogue rather than the individual patterns
 
 We will:
 
-* Holistically look at the current catalogue
+* Focus on the catalogue holistically
+* Constantly consider the needs of our users
 
 We won't:
 
 * Focus on the existing patterns - We are going to assume the current patterns and pattern structure is fit for purpose
 * Write new patterns
-
-
+* Worry implementation details - There is plenty of time for that later
 
 https://github.com/Green-Software-Foundation/patterns/discussions/280
 
