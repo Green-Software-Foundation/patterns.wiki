@@ -22,6 +22,13 @@ We are going to run a series of virtual Design Thinking workshops to restart and
 
 https://github.com/Green-Software-Foundation/patterns/discussions/280
 
+### Success will be:
+
+* Us all aligned on the purpose of the Green Software Patterns and how they can have a positive impact
+* Getting to the root cause of the current project challenges
+* The Patterns project team excited by the new direction
+* The team having a clear path forward
+
 # When
 
 The workshops will run on:
