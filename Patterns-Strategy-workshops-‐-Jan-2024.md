@@ -20,8 +20,6 @@ We are going to run a series of virtual Design Thinking workshops to restart and
 * Write new patterns
 * Worry implementation details - There is plenty of time for that later
 
-https://github.com/Green-Software-Foundation/patterns/discussions/280
-
 ### Success will be:
 
 * Us all aligned on the purpose of the Green Software Patterns and how they can have a positive impact
