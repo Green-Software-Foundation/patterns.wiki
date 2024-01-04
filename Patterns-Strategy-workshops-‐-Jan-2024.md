@@ -20,12 +20,13 @@ We are going to run a series of virtual Design Thinking workshops to restart and
 * Write new patterns
 * Worry implementation details - There is plenty of time for that later
 
-### Success will be:
+### Success will mean:
 
 * Us all aligned on the purpose of the Green Software Patterns and how they can have a positive impact
 * Getting to the root cause of the current project challenges
-* The Patterns project team excited by the new direction
-* The team having a clear path forward
+* Having a clear path forward for the Patterns project
+* Team excited by the new direction
+* Clear next steps
 
 # When
 
