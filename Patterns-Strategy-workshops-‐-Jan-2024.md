@@ -45,6 +45,8 @@ We will present the outcomes of the workshops in the project call on Tuesday 27t
 
 # Who
 
+https://github.com/Green-Software-Foundation/patterns/discussions/280
+
 Facilitator - [Peter Wadsworth](https://www.linkedin.com/in/petewadsworth/)
 
 Participant | Member Organisation | Role | WS1 | WS2 | WS3 | WS4 |
