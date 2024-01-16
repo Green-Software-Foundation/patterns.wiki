@@ -72,6 +72,7 @@ imdacharlene | IMDA | Assistant Director , BizTech Group
 simonthurman | Microsoft | Cloud Solution Architect
 tholewis | Microsoft | Principal Developer Advocate
 josephrossetto | AVEVA | Lead UX Designer 
+EvanPrice0 | Mastercard | Software Engineer
 
 # How
 
