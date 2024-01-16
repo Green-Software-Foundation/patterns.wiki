@@ -71,7 +71,7 @@ ikolaxis | Accenture | Director - Technology Research
 imdacharlene | IMDA | Assistant Director , BizTech Group
 simonthurman | Microsoft | Cloud Solution Architect
 tholewis | Microsoft | Principal Developer Advocate
-
+josephrossetto | AVEVA | Lead UX Designer 
 
 # How
 
