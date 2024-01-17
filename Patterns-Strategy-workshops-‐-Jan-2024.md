@@ -13,6 +13,7 @@ We are going to run a series of virtual Design Thinking workshops to restart and
 * Focus on the catalogue holistically
 * Consider Information Architecture
 * Constantly consider the needs of our users
+* Get to a starting point, not an end-point
 
 ### We won't:
 
