@@ -81,6 +81,13 @@ cf-almeida | Microsoft | Senior Design Researcher - Education and Learning
 * We will collaborate using Miro. The board will be publicly accessible for those not able to attend
 * A participant pack will be provided for those attending to ensure we are able to get the most from our time together
 
-# Participant Pre-Read
+## Outline
 
-TBC
+* **Workshop 1:** Aligning around a design challenge by spending some time thinking about and discussing the needs of a person who wants to use the Patterns.
+* **Workshop 2:** Having decided what our user looks like we'll focus on what that they are trying to do with the Patterns - what problem are they trying to solve and why? What do they need help with?
+* **Workshop 3:** We'll look at some case studies and lay the foundations for our solutions using inter-team feedback and some good ol' fashioned "How might we....?" questions.
+* **Workshop 4:** Ideas for how we can structure the Patterns, and some discussion around our next steps for the project.
+
+## Participant Pre-Read
+
+Coming soon
