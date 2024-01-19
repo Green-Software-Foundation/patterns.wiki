@@ -59,7 +59,7 @@ pdematos12 | AVEVA | User Research Lead | Y
 sk16-dev | Microsoft | Business Program Manager, Product Operations | Y
 cdhaens | Siemens | Head of Research Group | 
 philippqf | Siemens | User Experience Designer | Y
-filga | Shell | Sustainable Software Lead | 
+filga | Shell | Sustainable Software Lead | Y
 sheptris | Shell | Principle Software Engineer \| Engineering Lead, Carbon Trading at Shell | 
 muemich | re:cinq | Chief Technology Officer | Y
 navveenb | Accenture | Managing Director & Chief Technologist - Technology Sustainability Innovation | 
