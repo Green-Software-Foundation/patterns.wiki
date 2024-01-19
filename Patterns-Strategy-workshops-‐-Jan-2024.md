@@ -51,7 +51,7 @@ Facilitator - [Peter Wadsworth](https://www.linkedin.com/in/petewadsworth/)
 
 Participant | Member Organisation | Role | WS1 | WS2 | WS3 | WS4 |
 -- | -- | -- | -- | -- | -- | -- |
-franziska-warncke | NTT Data | Cloud Engineer | 
+franziska-warncke | NTT Data | Cloud Engineer | Y
 Cavvar | NTT Data | Senior Technical Consultant | 
 greenhsu123 | Goldman Sachs | SRE | 
 kapokasa | AVEVA | R&D Partner Technologist | 
