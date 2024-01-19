@@ -51,29 +51,29 @@ Facilitator - [Peter Wadsworth](https://www.linkedin.com/in/petewadsworth/)
 
 Participant | Member Organisation | Role | WS1 | WS2 | WS3 | WS4 |
 -- | -- | -- | -- | -- | -- | -- |
-franziska-warncke | NTT Data | Cloud Engineer
-Cavvar | NTT Data | Senior Technical Consultant
-greenhsu123 | Goldman Sachs | SRE
-kapokasa | AVEVA | R&D Partner Technologist
-pdematos12 | AVEVA | User Research Lead
-sk16-dev | Microsoft | Business Program Manager, Product Operations
-cdhaens | Siemens | Head of Research Group
-philippqf | Siemens | User Experience Designer
-filga | Shell | Sustainable Software Lead
-sheptris | Shell | Principle Software Engineer \| Engineering Lead, Carbon Trading at Shell
-muemich | re:cinq | Chief Technology Officer
-navveenb | Accenture | Managing Director & Chief Technologist - Technology Sustainability Innovation
-tellingmachine | Aveva | Principal Technologist
-sfontanarrosa | Globant | VP of Technology
-peaMS | Microsoft | Principal Engineering Manager, FastTrack for Azure
-pgregrivera | CAST | VP CAST Highlight
-ikolaxis | Accenture | Director - Technology Research
-imdacharlene | IMDA | Assistant Director , BizTech Group
-simonthurman | Microsoft | Cloud Solution Architect
-tholewis | Microsoft | Principal Developer Advocate
-josephrossetto | AVEVA | Lead UX Designer 
-EvanPrice0 | Mastercard | Software Engineer
-cf-almeida | Microsoft | Senior Design Researcher - Education and Learning
+franziska-warncke | NTT Data | Cloud Engineer | 
+Cavvar | NTT Data | Senior Technical Consultant | 
+greenhsu123 | Goldman Sachs | SRE | 
+kapokasa | AVEVA | R&D Partner Technologist | 
+pdematos12 | AVEVA | User Research Lead | 
+sk16-dev | Microsoft | Business Program Manager, Product Operations | 
+cdhaens | Siemens | Head of Research Group | 
+philippqf | Siemens | User Experience Designer | 
+filga | Shell | Sustainable Software Lead | 
+sheptris | Shell | Principle Software Engineer \| Engineering Lead, Carbon Trading at Shell | 
+muemich | re:cinq | Chief Technology Officer | 
+navveenb | Accenture | Managing Director & Chief Technologist - Technology Sustainability Innovation | 
+tellingmachine | Aveva | Principal Technologist | 
+sfontanarrosa | Globant | VP of Technology | 
+peaMS | Microsoft | Principal Engineering Manager, FastTrack for Azure | 
+pgregrivera | CAST | VP CAST Highlight | 
+ikolaxis | Accenture | Director - Technology Research | 
+imdacharlene | IMDA | Assistant Director , BizTech Group | 
+simonthurman | Microsoft | Cloud Solution Architect | 
+tholewis | Microsoft | Principal Developer Advocate | 
+josephrossetto | AVEVA | Lead UX Designer | 
+EvanPrice0 | Mastercard | Software Engineer | 
+cf-almeida | Microsoft | Senior Design Researcher - Education and Learning | 
 
 # How
 
