@@ -63,7 +63,7 @@ filga | Shell | Sustainable Software Lead |
 sheptris | Shell | Principle Software Engineer \| Engineering Lead, Carbon Trading at Shell | 
 muemich | re:cinq | Chief Technology Officer | Y
 navveenb | Accenture | Managing Director & Chief Technologist - Technology Sustainability Innovation | 
-tellingmachine | Aveva | Principal Technologist | 
+tellingmachine | Aveva | Principal Technologist | Y
 sfontanarrosa | Globant | VP of Technology | Y
 peaMS | Microsoft | Principal Engineering Manager, FastTrack for Azure | 
 pgregrivera | CAST | VP CAST Highlight | Y
