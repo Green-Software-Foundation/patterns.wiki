@@ -55,21 +55,21 @@ franziska-warncke | NTT Data | Cloud Engineer |
 Cavvar | NTT Data | Senior Technical Consultant | 
 greenhsu123 | Goldman Sachs | SRE | 
 kapokasa | AVEVA | R&D Partner Technologist | 
-pdematos12 | AVEVA | User Research Lead | 
-sk16-dev | Microsoft | Business Program Manager, Product Operations | 
+pdematos12 | AVEVA | User Research Lead | Y
+sk16-dev | Microsoft | Business Program Manager, Product Operations | Y
 cdhaens | Siemens | Head of Research Group | 
-philippqf | Siemens | User Experience Designer | 
+philippqf | Siemens | User Experience Designer | Y
 filga | Shell | Sustainable Software Lead | 
 sheptris | Shell | Principle Software Engineer \| Engineering Lead, Carbon Trading at Shell | 
-muemich | re:cinq | Chief Technology Officer | 
+muemich | re:cinq | Chief Technology Officer | Y
 navveenb | Accenture | Managing Director & Chief Technologist - Technology Sustainability Innovation | 
 tellingmachine | Aveva | Principal Technologist | 
-sfontanarrosa | Globant | VP of Technology | 
+sfontanarrosa | Globant | VP of Technology | Y
 peaMS | Microsoft | Principal Engineering Manager, FastTrack for Azure | 
-pgregrivera | CAST | VP CAST Highlight | 
+pgregrivera | CAST | VP CAST Highlight | Y
 ikolaxis | Accenture | Director - Technology Research | 
 imdacharlene | IMDA | Assistant Director , BizTech Group | 
-simonthurman | Microsoft | Cloud Solution Architect | 
+simonthurman | Microsoft | Cloud Solution Architect | Y
 tholewis | Microsoft | Principal Developer Advocate | 
 josephrossetto | AVEVA | Lead UX Designer | 
 EvanPrice0 | Mastercard | Software Engineer | 
