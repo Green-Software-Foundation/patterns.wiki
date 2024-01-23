@@ -74,7 +74,7 @@ tholewis | Microsoft | Principal Developer Advocate |
 josephrossetto | AVEVA | Lead UX Designer | Y
 EvanPrice0 | Mastercard | Software Engineer | 
 cf-almeida | Microsoft | Senior Design Researcher - Education and Learning | Y
-KarthikeyanKumar17 | Shell | Principal Data Engineer | 
+KarthikeyanKumar17 | Shell | Principal Data Engineer | Y
 
 # How
 
