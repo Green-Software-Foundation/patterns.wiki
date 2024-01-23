@@ -53,7 +53,7 @@ Participant | Member Organisation | Role | WS1 | WS2 | WS3 | WS4 |
 -- | -- | -- | -- | -- | -- | -- |
 franziska-warncke | NTT Data | Cloud Engineer | Y
 Cavvar | NTT Data | Senior Technical Consultant | Y
-greenhsu123 | Goldman Sachs | SRE | 
+greenhsu123 | Goldman Sachs | SRE | N
 kapokasa | AVEVA | R&D Partner Technologist | 
 pdematos12 | AVEVA | User Research Lead | Y
 sk16-dev | Microsoft | Business Program Manager, Product Operations | Y
@@ -67,7 +67,7 @@ tellingmachine | Aveva | Principal Technologist | Y
 sfontanarrosa | Globant | VP of Technology | Y
 peaMS | Microsoft | Principal Engineering Manager, FastTrack for Azure | 
 pgregrivera | CAST | VP CAST Highlight | Y
-ikolaxis | Accenture | Director - Technology Research | 
+ikolaxis | Accenture | Director - Technology Research | M
 imdacharlene | IMDA | Assistant Director , BizTech Group | 
 simonthurman | Microsoft | Cloud Solution Architect | Y
 tholewis | Microsoft | Principal Developer Advocate | 
