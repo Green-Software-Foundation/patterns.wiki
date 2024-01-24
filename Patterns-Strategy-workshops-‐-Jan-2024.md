@@ -54,7 +54,7 @@ Participant | Member Organisation | Role | WS1 | WS2 | WS3 | WS4 |
 franziska-warncke | NTT Data | Cloud Engineer | Y
 Cavvar | NTT Data | Senior Technical Consultant | Y
 greenhsu123 | Goldman Sachs | SRE | N
-kapokasa | AVEVA | R&D Partner Technologist | 
+kapokasa | AVEVA | R&D Partner Technologist | Y
 pdematos12 | AVEVA | User Research Lead | Y
 sk16-dev | Microsoft | Business Program Manager, Product Operations | Y
 cdhaens | Siemens | Head of Research Group | 
