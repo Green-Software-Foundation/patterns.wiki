@@ -89,6 +89,6 @@ KarthikeyanKumar17 | Shell | Principal Data Engineer | Y |
 * **Workshop 3:** We'll look at some case studies and lay the foundations for our solutions using inter-team feedback and some good ol' fashioned "How might we....?" questions.
 * **Workshop 4:** Ideas for how we can structure the Patterns, and some discussion around our next steps for the project.
 
-## Participant Pre-Read
+## Workshop Introduction
 
-Coming soon
+https://docs.google.com/presentation/d/e/2PACX-1vRr_lZ2rQiMQe0IRHEbeupajKHfW18cHTPZj5NdqMP_qyiyvKI8CtdpNy8EveYBKzSAMu4OZb1RWvkP/pub?start=false&loop=true&delayms=5000
