@@ -60,7 +60,7 @@ sk16-dev | Microsoft | Business Program Manager, Product Operations | Y |
 cdhaens | Siemens | Head of Research Group | Y |
 philippqf | Siemens | User Experience Designer | Y |
 filga | Shell | Sustainable Software Lead | Y |
-sheptris | Shell | Principle Software Engineer | Engineering Lead, Carbon Trading at Shell | N |
+sheptris | Shell | Principle Software Engineer | N |
 muemich | re:cinq | Chief Technology Officer | Y |
 navveenb | Accenture | Managing Director & Chief Technologist - Technology Sustainability Innovation | N |
 tellingmachine | Aveva | Principal Technologist | Y |
