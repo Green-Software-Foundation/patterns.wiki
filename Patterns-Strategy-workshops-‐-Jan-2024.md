@@ -51,30 +51,30 @@ Facilitator - [Peter Wadsworth](https://www.linkedin.com/in/petewadsworth/)
 
 Participant | Member Organisation | Role | WS1 | WS2 | WS3 | WS4 |
 -- | -- | -- | -- | -- | -- | -- |
-franziska-warncke | NTT Data | Cloud Engineer | Y |
+franziska-warncke | NTT Data | Cloud Engineer | Y | Y
 Cavvar | NTT Data | Senior Technical Consultant | Y |
 greenhsu123 | Goldman Sachs | SRE |  |
 kapokasa | AVEVA | R&D Partner Technologist | Y |
-pdematos12 | AVEVA | User Research Lead | Y |
-sk16-dev | Microsoft | Business Program Manager, Product Operations | Y |
+pdematos12 | AVEVA | User Research Lead | Y | Y
+sk16-dev | Microsoft | Business Program Manager, Product Operations | Y | Y
 cdhaens | Siemens | Head of Research Group | Y |
-philippqf | Siemens | User Experience Designer | Y |
-filga | Shell | Sustainable Software Lead | Y |
+philippqf | Siemens | User Experience Designer | Y | Y
+filga | Shell | Sustainable Software Lead | Y | Y
 sheptris | Shell | Principle Software Engineer |  |
-muemich | re:cinq | Chief Technology Officer | Y |
+muemich | re:cinq | Chief Technology Officer | Y | Y
 navveenb | Accenture | Managing Director & Chief Technologist - Technology Sustainability Innovation | |
-tellingmachine | Aveva | Principal Technologist | Y |
-sfontanarrosa | Globant | VP of Technology | Y |
+tellingmachine | Aveva | Principal Technologist | Y | Y
+sfontanarrosa | Globant | VP of Technology | Y | Y
 peaMS | Microsoft | Principal Engineering Manager, FastTrack for Azure |  |
-pgregrivera | CAST | VP CAST Highlight | Y |
+pgregrivera | CAST | VP CAST Highlight | Y | N
 ikolaxis | Accenture | Director - Technology Research | Y |
-imdacharlene | IMDA | Assistant Director , BizTech Group |  |
-simonthurman | Microsoft | Cloud Solution Architect | Y |
+imdacharlene | IMDA | Assistant Director , BizTech Group |  | 
+simonthurman | Microsoft | Cloud Solution Architect | Y | Y
 tholewis | Microsoft | Principal Developer Advocate | Y |
 josephrossetto | AVEVA | Lead UX Designer | Y |
-EvanPrice0 | Mastercard | Software Engineer | Y |
+EvanPrice0 | Mastercard | Software Engineer | Y | N
 cf-almeida | Microsoft | Senior Design Researcher - Education and Learning | Y |
-KarthikeyanKumar17 | Shell | Principal Data Engineer | Y |
+KarthikeyanKumar17 | Shell | Principal Data Engineer | Y | Y
 
 # How
 
