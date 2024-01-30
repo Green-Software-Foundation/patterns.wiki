@@ -57,7 +57,7 @@ greenhsu123 | Goldman Sachs | SRE |  |
 kapokasa | AVEVA | R&D Partner Technologist | Y |
 pdematos12 | AVEVA | User Research Lead | Y | Y
 sk16-dev | Microsoft | Business Program Manager, Product Operations | Y | Y
-cdhaens | Siemens | Head of Research Group | Y |
+cdhaens | Siemens | Head of Research Group | Y | N
 philippqf | Siemens | User Experience Designer | Y | Y
 filga | Shell | Sustainable Software Lead | Y | Y
 sheptris | Shell | Principle Software Engineer |  |
