@@ -64,7 +64,7 @@ sheptris | Shell | Principle Software Engineer | N | N | N | N |
 muemich | re:cinq | Chief Technology Officer | Y | Y | N | 
 navveenb | Accenture | Managing Director & Chief Technologist - Technology Sustainability Innovation | N | N | N |
 tellingmachine | Aveva | Principal Technologist | Y | Y | Y |
-sfontanarrosa | Globant | VP of Technology | Y | Y | N |
+sfontanarrosa | Globant | VP of Technology | Y | Y | N | N |
 peaMS | Microsoft | Principal Engineering Manager, FastTrack for Azure | N | N | N | N |
 pgregrivera | CAST | VP CAST Highlight | Y | N | Y |
 ikolaxis | Accenture | Director - Technology Research | Y | N | N |
