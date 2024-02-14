@@ -4,7 +4,7 @@ We are going to run a series of virtual Design Thinking workshops to restart and
 
 ### We want to:
 
-* Redesign the Green Software Pattern experience
+* Redesign the Green Software Patterns experience to empower software teams throughout the world to build greener applications
 * Consider how we position the GSF as the authority on green software pattern
 * Develop a new strategy to help the catalogue continue growing and evolving beyond the current state
 
