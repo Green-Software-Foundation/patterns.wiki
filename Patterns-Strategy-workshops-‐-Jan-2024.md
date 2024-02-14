@@ -86,8 +86,8 @@ KarthikeyanKumar17 | Shell | Principal Data Engineer | Y | Y | Y | N |
 
 * **Workshop 1:** Aligning around a design challenge by spending some time thinking about and discussing the needs of a person who wants to use the Patterns.
 * **Workshop 2:** Having decided what our user looks like we'll focus on what that they are trying to do with the Patterns - what problem are they trying to solve and why? What do they need help with?
-* **Workshop 3:** We'll look at some case studies and lay the foundations for our solutions using inter-team feedback and some good ol' fashioned "How might we....?" questions.
-* **Workshop 4:** Ideas for how we can structure the Patterns, and some discussion around our next steps for the project.
+* **Workshop 3:** 
+* **Workshop 4:** 
 
 ## Workshop Introduction
 
