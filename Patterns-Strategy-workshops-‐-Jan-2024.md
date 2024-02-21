@@ -51,29 +51,29 @@ Facilitator - [Peter Wadsworth](https://www.linkedin.com/in/petewadsworth/)
 
 Participant | Member Organisation | Role | WS1 | WS2 | WS3 | WS4 |
 -- | -- | -- | -- | -- | -- | -- |
-franziska-warncke | NTT Data | Cloud Engineer | Y | N | N |
-Cavvar | NTT Data | Senior Technical Consultant | Y | N | Y |
+franziska-warncke | NTT Data | Cloud Engineer | Y | N | N | N |
+Cavvar | NTT Data | Senior Technical Consultant | Y | N | Y | N |
 greenhsu123 | Goldman Sachs | SRE | N | N | N | N |
 kapokasa | AVEVA | R&D Partner Technologist | Y | Y | Y | Y | 
-pdematos12 | AVEVA | User Research Lead | Y | Y | Y | Y
-sk16-dev | Microsoft | Business Program Manager, Product Operations | Y | Y | N |
-cdhaens | Siemens | Head of Research Group | Y | N | N |
-philippqf | Siemens | User Experience Designer | Y | Y | Y |
-filga | Shell | Sustainable Software Lead | Y | Y | N |
+pdematos12 | AVEVA | User Research Lead | Y | Y | Y | Y |
+sk16-dev | Microsoft | Business Program Manager, Product Operations | Y | Y | N | Y |
+cdhaens | Siemens | Head of Research Group | Y | N | N | N |
+philippqf | Siemens | User Experience Designer | Y | Y | Y | Y |
+filga | Shell | Sustainable Software Lead | Y | Y | N | Y |
 sheptris | Shell | Principle Software Engineer | N | N | N | N |
-muemich | re:cinq | Chief Technology Officer | Y | Y | N | 
-navveenb | Accenture | Managing Director & Chief Technologist - Technology Sustainability Innovation | N | N | N |
-tellingmachine | Aveva | Principal Technologist | Y | Y | Y |
+muemich | re:cinq | Chief Technology Officer | Y | Y | N |  N |
+navveenb | Accenture | Managing Director & Chief Technologist - Technology Sustainability Innovation | N | N | N | N |
+tellingmachine | Aveva | Principal Technologist | Y | Y | Y | Y |
 sfontanarrosa | Globant | VP of Technology | Y | Y | N | N |
 peaMS | Microsoft | Principal Engineering Manager, FastTrack for Azure | N | N | N | N |
-pgregrivera | CAST | VP CAST Highlight | Y | N | Y |
-ikolaxis | Accenture | Director - Technology Research | Y | N | N |
-imdacharlene | IMDA | Assistant Director , BizTech Group | N | N | N |
-simonthurman | Microsoft | Cloud Solution Architect | Y | Y | Y | 
-tholewis | Microsoft | Principal Developer Advocate | Y | N | Y |
-josephrossetto | AVEVA | Lead UX Designer | Y | Y | Y |
+pgregrivera | CAST | VP CAST Highlight | Y | N | Y | Y |
+ikolaxis | Accenture | Director - Technology Research | Y | N | N | N |
+imdacharlene | IMDA | Assistant Director , BizTech Group | N | N | N | N |
+simonthurman | Microsoft | Cloud Solution Architect | Y | Y | Y | N |
+tholewis | Microsoft | Principal Developer Advocate | Y | N | Y | Y |
+josephrossetto | AVEVA | Lead UX Designer | Y | Y | Y | Y |
 EvanPrice0 | Mastercard | Software Engineer | Y | N | N | N |
-cf-almeida | Microsoft | Senior Design Researcher - Education and Learning | Y | Y | Y | 
+cf-almeida | Microsoft | Senior Design Researcher - Education and Learning | Y | Y | Y | Y |
 KarthikeyanKumar17 | Shell | Principal Data Engineer | Y | Y | Y | N |
 
 # How
