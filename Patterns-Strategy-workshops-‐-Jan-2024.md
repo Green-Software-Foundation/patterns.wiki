@@ -41,7 +41,7 @@ Each workshop will start at 16:00 GMT and run for 2 hours.
 
 The workshops are spread over multiple weeks to allow those not able to attend to get involved between sessions.
 
-We will present the outcomes of the workshops in the project call on Tuesday 27th February 2024.
+We will present the outcomes of the workshops in the project call on Tuesday 12 March 2024.
 
 # Who
 
