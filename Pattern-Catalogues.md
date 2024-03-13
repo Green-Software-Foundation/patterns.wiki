@@ -24,7 +24,7 @@
 
 ## Mobile patterns
 
-* https://tqrg.github.io/energy-patterns/#/
+* [Energy Patterns for Mobile Apps](https://tqrg.github.io/energy-patterns/#/)
 
 ## Product patterns
 
