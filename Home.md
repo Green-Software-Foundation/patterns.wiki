@@ -2,7 +2,7 @@ Welcome to the patterns wiki!
 
 # Resources
 
-* https://github.com/Green-Software-Foundation/patterns/wiki/Pattern-Catalogues
+* [Patterns Catalogues](https://github.com/Green-Software-Foundation/patterns/wiki/Pattern-Catalogues)
 
 # Events
 
