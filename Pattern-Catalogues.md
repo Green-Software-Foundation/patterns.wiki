@@ -22,6 +22,10 @@
 * [Responsible Design Card Library v1.0](https://docs.google.com/presentation/d/1PjKtTrIQjppasdPP5jz2O6X-eFO-CrQFqCwruMnXhdg/edit#slide=id.g25df662030f_1_130)
 * https://greentheweb.com/best-practices/
 
+## Mobile patterns
+
+* https://tqrg.github.io/energy-patterns/#/
+
 ## Product patterns
 
 * [Climate Product Leaders](https://climateproductleaders.myflodesk.com/)
