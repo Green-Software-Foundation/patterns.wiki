@@ -90,10 +90,6 @@ KarthikeyanKumar17 | Shell | Principal Data Engineer | Y | Y | Y | N |
 * **Workshop 3:** 
 * **Workshop 4:** 
 
-## Workshop Introduction
-
-https://docs.google.com/presentation/d/e/2PACX-1vRr_lZ2rQiMQe0IRHEbeupajKHfW18cHTPZj5NdqMP_qyiyvKI8CtdpNy8EveYBKzSAMu4OZb1RWvkP/pub?start=false&loop=true&delayms=5000
-
 # Outcomes
 
 * [Executive Summary](https://drive.google.com/file/d/18BVbPmRAfx97XyX1wWthjHDVbmSjSasN/view?usp=drive_link)
