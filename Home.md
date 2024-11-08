@@ -3,6 +3,7 @@ Welcome to the patterns wiki!
 # Resources
 
 * [Patterns Catalogues](https://github.com/Green-Software-Foundation/patterns/wiki/Pattern-Catalogues)
+* [Adoption of Patterns](https://github.com/Green-Software-Foundation/patterns/wiki/Adoption-of-the-patterns)
 
 # Workshops
 
