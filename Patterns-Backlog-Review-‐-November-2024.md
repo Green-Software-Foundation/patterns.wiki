@@ -22,6 +22,7 @@
 | ["Right-sizing" Kubernetes Instances](https://github.com/Green-Software-Foundation/patterns/issues/164) | In cloud | No | Yes | Can be absorbed into the existing pattern | Do we need a section for k8s patterns, it not really all Cloud | Close |
 | [Add additional description field](https://github.com/Green-Software-Foundation/patterns/issues/184) | NA | NA | NA | Shown as ongoing, looks like done | Look to see if all task related to this is done |
 
+
 ## Grouping Chart
 
 ```mermaid
