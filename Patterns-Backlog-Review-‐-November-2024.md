@@ -7,5 +7,5 @@ Review the existing Patterns project backlog and categorise all the open issues:
 |[Azure well architected Framework patterns](https://github.com/Green-Software-Foundation/patterns/issues/108)|Yes|Yes|No|Intresting and can be put in different categories |NA|Take up|
 |[Specify Pattern Reading Persona(s)](https://github.com/Green-Software-Foundation/patterns/issues/122)|No|No|No|No| Can consider the idea of persona based patterns while restructuring|Take up if restructuring patterns is picked up|
 |[Collaboration with W3C web patterns](https://github.com/Green-Software-Foundation/patterns/issues/126)|Yes|Yes|NA| NA| Uplift-Check possibility|Take|
-|[Add uglify pattern](https://github.com/Green-Software-Foundation/patterns/issues/323)|Web|No|No|No| No|Close|
+|[Add uglify pattern](https://github.com/Green-Software-Foundation/patterns/issues/323)|Web|No|No|No|NA|Take after restructuring|
 
