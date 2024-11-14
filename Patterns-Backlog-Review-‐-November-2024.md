@@ -1,7 +1,7 @@
 Review the existing Patterns project backlog and categorise all the open issues: https://github.com/Green-Software-Foundation/patterns/issues
 
-| Pending Issues | Existing Category | New category | Overlapping with existing | Suggestions | Future Action| Action|
-|---|---|---|---|---|---|---|
+| Pending Issues | Existing Category | New category | Overlapping with existing | Suggestions | Future Action| Action| State|
+|---|---|---|---|---|---|---|---|
 | [Design Category for coding patterns](https://github.com/Green-Software-Foundation/patterns/issues/91) | No | maybe | No | Coding practices are compiler specific | Maybe find the best practices of languages to see if they can be correlated with SCI | Close|
 [Automatically scaledown K8s clusters](https://github.com/Green-Software-Foundation/patterns/issues/96)|Cloud|No|Yes|NA|NA|Close|
 |[Azure well architected Framework patterns](https://github.com/Green-Software-Foundation/patterns/issues/108)|Yes|Yes|No|Intresting and can be put in different categories |NA|Take up|
