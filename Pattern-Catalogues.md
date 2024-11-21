@@ -20,6 +20,7 @@
 * [Design patterns](https://ui-patterns.com/patterns)
 * [Design Patterns - BBC GEL](https://www.bbc.co.uk/gel/guidelines/category/design-patterns)
 * [Responsible Design Card Library v1.0](https://docs.google.com/presentation/d/1PjKtTrIQjppasdPP5jz2O6X-eFO-CrQFqCwruMnXhdg/edit#slide=id.g25df662030f_1_130)
+* [Responsible Tech Playbook](https://www.thoughtworks.com/en-gb/about-us/social-change/responsible-tech-playbook)
 * https://greentheweb.com/best-practices/
 
 ## Mobile patterns
@@ -38,6 +39,11 @@
 * https://github.com/cnumr/best-practices
 * https://gr491.isit-europe.org/en/
 * https://almanac.httparchive.org/en/2022/sustainability
+
+## User Experience
+
+* https://www.climatedesigners.org/resources
+* https://suxnetwork.notion.site/SUX-Network-Resource-Collection-36fe841f898b4fe9a8f37b6636852c49
 
 ## Misc
 
