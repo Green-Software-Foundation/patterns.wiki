@@ -29,5 +29,5 @@
 - Reach out to Savannah to discuss the Google Go Green Guides
 - Connect Patterns with Paula & GDS group
 - Connect Patterns with AVEVA & Mastercard
-- Russ Put all the workshop outputs on the wiki
+- Russ Put all the workshop outputs on the wiki - https://github.com/Green-Software-Foundation/patterns/wiki/Report-on-the-Patterns-Strategy-Workshops-%E2%80%90-Jan-2024
 - Review the New User Journeys that came out of the workshop
