@@ -1,4 +1,4 @@
-[Patterns Strategy Workshops - Summary](https://docs.google.com/presentation/d/1MDFCtPB8zGXOU1dglB-hnaBBezfNw0X_UAgjlTe53RI/edit#slide=id.g12c457ac437_0_110)
+[Patterns Strategy Workshops - Summary](https://docs.google.com/presentation/d/1MDFCtPB8zGXOU1dglB-hnaBBezfNw0X_UAgjlTe53RI/edit?usp=sharing)
 
 New User Journeys
 -----------------
