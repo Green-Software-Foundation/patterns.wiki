@@ -1,9 +1,12 @@
-Welcome to the patterns wiki!
+Welcome to the Green Software Patterns wiki!
 
 # Resources
 
-* [Patterns Catalogues](https://github.com/Green-Software-Foundation/patterns/wiki/Pattern-Catalogues)
-* [Adoption of Patterns](https://github.com/Green-Software-Foundation/patterns/wiki/Adoption-of-the-patterns)
+* [Adoption Stories](https://github.com/Green-Software-Foundation/patterns/wiki/Adoption-Stories)
+
+# References
+
+* [Research into other patterns catalogues](https://github.com/Green-Software-Foundation/patterns/wiki/Pattern-Catalogues)
 
 # Workshops
 
