@@ -57,3 +57,27 @@ People are curious - Asking questions - Becoming aware - Be more conscious - Be 
 ## Assets
 
 * https://github.com/user-attachments/files/15806068/Mastercard.Catalogue.of.Patterns.and.Practices.pdf
+
+---
+
+# EPAM
+
+## Context
+
+* Setup a working group of Developers, Architects, Engineers, DevOps, Consultants, PM
+* Critical audit of the patterns
+    * Like, love, adapt
+* Sit alongside and compliment stand ways of working e.g Development approaches
+* Evolving Patterns into Practises
+* “Formed a working group to review and adapt GSF practices, and aligning these practices with existing delivery processes”
+* Help us build greener software for our clients
+
+## Results
+
+TBC
+
+## Assets
+
+* https://www.youtube.com/live/fGFeHaYtf5A?si=iBzY251NbVb5869M&t=1781
+* [Decarbonize Software 2023 – Redefining the Future of Software | EPAM](https://www.epam.com/about/newsroom/in-the-news/2023/decarbonize-software-2023-redefining-the-future-of-software)
+
