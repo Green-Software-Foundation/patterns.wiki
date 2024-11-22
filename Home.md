@@ -6,7 +6,7 @@ Welcome to the Green Software Patterns wiki!
 
 # References
 
-* [Research into other patterns catalogues](https://github.com/Green-Software-Foundation/patterns/wiki/Pattern-Catalogues)
+* [Research into other patterns catalogues](https://github.com/Green-Software-Foundation/patterns/wiki/Pattern-catalogues-research)
 
 # Workshops
 
