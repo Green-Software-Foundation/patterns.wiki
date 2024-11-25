@@ -1,0 +1,1 @@
+Following table include every issues with will be taken into account after restructering
