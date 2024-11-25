@@ -1,0 +1,1 @@
+Following table include every issues, which can be closed directly
