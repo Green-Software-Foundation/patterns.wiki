@@ -6,17 +6,19 @@
 
 ## Analysis
 * Speak with Google, AVEVA, Mastercard
+* Card Sort
 * Define the concept/scope
 
 ## Design
-* Workshop with UX designers
+* Information Architecture - New catalogue structure 
+* User Experience Design
 * Choose new platform?
 
 ## Development
 * 
 
 ## Publication
-
+*
 
 # Governance Actions
 
