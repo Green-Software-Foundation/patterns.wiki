@@ -3,7 +3,8 @@
 * Stage 1: UX Consort (UX Group) | Individual pattern structure revamp (UI designers) | Graduation of patterns 
 UX Consort (UX Group): 15 response per month -> at least 3 months | Deadline: Begin of June 2025
 Individual pattern structure revamp (UI designers): 
-Graduation of patterns: 
+Notion not accessable for all people? 
+Graduation of patterns: End of April 2025
 * Stage 2: Update current patterns to new structure | Add new patterns
 * Stage 3 (bonus): Add automation for initial review
 
