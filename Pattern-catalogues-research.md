@@ -1,5 +1,9 @@
 # Pattern Catalogues
 
+# General Green Software
+
+* [Digital Sustainability Game](https://docs.google.com/document/d/1a5cvPyPw8PBM3UtVPZ0UqGnkpL1Ry0IDgTg02CsOjPw/edit?usp=sharing)
+
 ## Architecture patterns
 
 * [Cloud design patterns - Azure Architecture Center | Microsoft Learn](https://learn.microsoft.com/en-us/azure/architecture/patterns/#catalog-of-patterns)
