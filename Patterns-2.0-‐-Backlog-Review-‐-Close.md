@@ -1,3 +1,8 @@
+> [!NOTE]
+> May 2026 - All issues have been closed.
+
+---
+
 Following table include every issues, which can be closed directly
 
 - [Automatically scaledown K8s clusters](https://github.com/Green-Software-Foundation/patterns/issues/96)
