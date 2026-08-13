@@ -3,8 +3,6 @@
 
 **Overall Assessment:** Needs Revision
 
-I read the live file at [[evaluate-using-a-service-mesh.md](https://claude.ai/epitaxy/docs/architecture/system-topology/evaluate-using-a-service-mesh.md)](docs/architecture/system-topology/evaluate-using-a-service-mesh.md). Going through all 11 principles:
-
 ---
 
 ### 1. Fewer, Better, Broader Patterns — ✗ FAIL
