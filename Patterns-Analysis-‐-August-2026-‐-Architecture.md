@@ -21,6 +21,22 @@
 
 Principle key: 1 Fewer/Better/Broader · 2 Patterns not Practices · 3 Honour Framing · 4 Action-on-Resource · 5 Complete Sections · 6 Conciseness · 7 Decision Confidence · 8 Testable Assumptions · 9 Real Considerations · 10 Trade-off Visibility · 11 No Duplication
 
+## Cross-cutting findings (Architecture category as a whole)
+
+**1. Missing Cost Impact is nearly universal.** 13 of 16 patterns fail Principle 5/10 on this alone. The only three with a complete Cost Impact section are the three modern AI patterns submitted by Naveen Balani (#3, #6, #9) — all undated, all correctly tagged `category: Architecture` in front matter. Every other pattern (2022–2024 vintage, front matter says `category: cloud` or `category: ai` — not a valid category value) lacks it. This strongly suggests Cost Impact was only enforced starting with the newer submission batch — worth raising with whoever maintains the review checklist, since it's not a per-pattern authoring lapse but a category-wide historical gap.
+
+**2. Three real duplication clusters, all worth a team decision before further per-pattern editing:**
+- **Serverless/on-demand execution:** #11 (`serverless-model-development`) is very likely superseded by #6 (`on-demand-execution-ai-agent-workloads`), which covers the same ground more thoroughly and completely. #16 (`use-serverless`) is the general/umbrella version of the same idea. Recommend consolidating #11 into #6, and deciding whether #16 becomes a "general case" pattern that #6 links to, or is folded in as a section.
+- **CPU/hardware architecture selection:** #14 (`evaluate-other-cpu-architectures`) and #15 (`use-cloud-native-processor-VMs`) are the same recommendation at two altitudes (general vs. ARM-specific), and #3 (`efficient-hardware-ai-workloads`) is the AI-specific version of the same underlying idea. Recommend consolidating #14 and #15 at minimum; #3 can likely stay separate given its AI-specific depth.
+- **Peak-demand flattening** (confirmed in the earlier Requirements review): #7 (`queue-non-urgent-requests`) here overlaps with `optimize-peak-cpu-utilization` (Operations) and `shed-lower-priority-traffic` (Requirements). Same recommendation as before — resolve via a merge discussion.
+- Additionally, #2 (`containerize-your-workload`) and #10 (`scale-logical-components-independently`) are complementary enough that a straight merge isn't obviously right, but #2's own text points readers to #10 — worth at least an explicit cross-reference if not a merge.
+
+**3. Two patterns are essentially stubs.** #12 (`energy-efficent-framework`) and #13 (`energy-efficent-models`) both have literal `None` for Assumptions and Considerations — not vague, but absent. These are the weakest patterns in the entire review across both categories assessed so far and should be prioritized for rework or removal ahead of the others.
+
+**4. Two patterns violate "Patterns, not Practices" via vendor-specificity rather than framework/code-level detail** — #8 (`reduce-network-traversal-between-VMs`) embeds bare vendor console-feature URLs as its Solution, and #15 (`use-cloud-native-processor-VMs`) is written as a buyer's guide to a specific 2022-era chip family. This is a slightly different flavor of Principle 2 violation than seen in the Requirements category (there it was mostly vague language; here it's over-specific, time-bound vendor detail) — worth naming as its own failure pattern when briefing authors.
+
+**5. Best patterns in the category:** [run-ai-models-edge](docs/architecture/system-topology/run-ai-models-edge.md) (10/11, essentially publication-ready) and [efficient-hardware-ai-workloads](docs/architecture/system-topology/efficient-hardware-ai-workloads.md) (9/11) — both from the same recent AI-focused submission batch, both demonstrate what a complete Cost Impact and honest Considerations section should look like for the rest of the catalogue to emulate.
+
 ---
 
 ## Per-pattern findings
@@ -202,21 +218,3 @@ Assessed in full detail earlier this conversation — **Fails: 1, 4, 5, 7, 8, 9,
 - **11** — This is the general/umbrella version of the same core idea covered by #11 (AI/ML-specific) and #6 (AI-agent-specific) — three patterns, one theme, three altitudes. The strongest three-way duplication cluster in the whole category.
 
 **Passes:** 1, 2, 3, 4, 6, 9 (cold-start and architecture-redesign considerations are genuine).
-
----
-
-## Cross-cutting findings (Architecture category as a whole)
-
-**1. Missing Cost Impact is nearly universal.** 13 of 16 patterns fail Principle 5/10 on this alone. The only three with a complete Cost Impact section are the three modern AI patterns submitted by Naveen Balani (#3, #6, #9) — all undated, all correctly tagged `category: Architecture` in front matter. Every other pattern (2022–2024 vintage, front matter says `category: cloud` or `category: ai` — not a valid category value) lacks it. This strongly suggests Cost Impact was only enforced starting with the newer submission batch — worth raising with whoever maintains the review checklist, since it's not a per-pattern authoring lapse but a category-wide historical gap.
-
-**2. Three real duplication clusters, all worth a team decision before further per-pattern editing:**
-- **Serverless/on-demand execution:** #11 (`serverless-model-development`) is very likely superseded by #6 (`on-demand-execution-ai-agent-workloads`), which covers the same ground more thoroughly and completely. #16 (`use-serverless`) is the general/umbrella version of the same idea. Recommend consolidating #11 into #6, and deciding whether #16 becomes a "general case" pattern that #6 links to, or is folded in as a section.
-- **CPU/hardware architecture selection:** #14 (`evaluate-other-cpu-architectures`) and #15 (`use-cloud-native-processor-VMs`) are the same recommendation at two altitudes (general vs. ARM-specific), and #3 (`efficient-hardware-ai-workloads`) is the AI-specific version of the same underlying idea. Recommend consolidating #14 and #15 at minimum; #3 can likely stay separate given its AI-specific depth.
-- **Peak-demand flattening** (confirmed in the earlier Requirements review): #7 (`queue-non-urgent-requests`) here overlaps with `optimize-peak-cpu-utilization` (Operations) and `shed-lower-priority-traffic` (Requirements). Same recommendation as before — resolve via a merge discussion.
-- Additionally, #2 (`containerize-your-workload`) and #10 (`scale-logical-components-independently`) are complementary enough that a straight merge isn't obviously right, but #2's own text points readers to #10 — worth at least an explicit cross-reference if not a merge.
-
-**3. Two patterns are essentially stubs.** #12 (`energy-efficent-framework`) and #13 (`energy-efficent-models`) both have literal `None` for Assumptions and Considerations — not vague, but absent. These are the weakest patterns in the entire review across both categories assessed so far and should be prioritized for rework or removal ahead of the others.
-
-**4. Two patterns violate "Patterns, not Practices" via vendor-specificity rather than framework/code-level detail** — #8 (`reduce-network-traversal-between-VMs`) embeds bare vendor console-feature URLs as its Solution, and #15 (`use-cloud-native-processor-VMs`) is written as a buyer's guide to a specific 2022-era chip family. This is a slightly different flavor of Principle 2 violation than seen in the Requirements category (there it was mostly vague language; here it's over-specific, time-bound vendor detail) — worth naming as its own failure pattern when briefing authors.
-
-**5. Best patterns in the category:** [run-ai-models-edge](docs/architecture/system-topology/run-ai-models-edge.md) (10/11, essentially publication-ready) and [efficient-hardware-ai-workloads](docs/architecture/system-topology/efficient-hardware-ai-workloads.md) (9/11) — both from the same recent AI-focused submission batch, both demonstrate what a complete Cost Impact and honest Considerations section should look like for the rest of the catalogue to emulate.
