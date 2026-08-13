@@ -1,4 +1,5 @@
-## "Use a service mesh only if needed" (`architecture/system-topology/evaluate-using-a-service-mesh`)
+## "Use a service mesh only if needed"
+`architecture/system-topology/evaluate-using-a-service-mesh`
 
 **Overall Assessment:** Needs Revision
 
